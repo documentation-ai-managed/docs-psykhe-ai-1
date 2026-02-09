@@ -1,0 +1,165 @@
+---
+title: Getting Started with PSYKHE AI
+description: Set up your PSYKHE AI account and complete your first steps to optimize your product catalog for AI-driven discovery.
+---
+
+## Prerequisites
+
+<Callout kind="info" title="Before You Begin">
+Ensure you have:
+- A valid email address for account creation
+- Your product catalog ready in CSV format or access to your e-commerce API
+- Basic familiarity with your dashboard at `https://dashboard.example.com`
+</Callout>
+
+Prepare your product data with essential fields like product ID, name, description, category, and price.
+
+## Step 1: Create and Verify Your Account
+
+Follow these steps to get started quickly.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Visit `https://dashboard.example.com/signup` and enter your email, company name, and password.
+
+    Create a strong password and agree to the terms.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for the verification email from PSYKHE AI.
+
+    Click the verification link to activate your account.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the dashboard and sign in with your credentials.
+
+    You'll land on the main dashboard overview.
+  </Step>
+</Steps>
+
+## Step 2: Connect Your Product Catalog
+
+Choose your preferred method to upload or connect your catalog.
+
+<Tabs>
+  <Tab title="CSV Upload" icon="upload">
+    <Steps>
+      <Step title="Prepare CSV">
+        Ensure your CSV has columns: `id`, `name`, `description`, `category`, `price`, `image_url`.
+      </Step>
+      <Step title="Upload">
+        In the dashboard, navigate to **Catalog** > **Upload CSV**.
+
+        Drag and drop your file or select it. Processing starts automatically.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="API Integration" icon="code">
+    Use the PSYKHE API to sync your catalog programmatically.
+
+    <CodeGroup tabs="JavaScript,Python">
+      ````javascript
+      const response = await fetch('https://api.example.com/v1/catalog/upload', {
+        method: 'POST',
+        headers: {
+          'Authorization': 'Bearer YOUR_API_KEY',
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          products: [
+            {
+              id: 'prod_001',
+              name: 'Wireless Headphones',
+              description: 'Premium noise-cancelling headphones',
+              category: 'electronics',
+              price: 199.99,
+              image_url: 'https://example.com/headphones.jpg'
+            }
+          ]
+        })
+      });
+      ````
+
+      ````python
+      import requests
+
+      response = requests.post(
+          'https://api.example.com/v1/catalog/upload',
+          headers={
+              'Authorization': 'Bearer YOUR_API_KEY',
+              'Content-Type': 'application/json'
+          },
+          json={
+              'products': [
+                  {
+                      'id': 'prod_001',
+                      'name': 'Wireless Headphones',
+                      'description': 'Premium noise-cancelling headphones',
+                      'category': 'electronics',
+                      'price': 199.99,
+                      'image_url': 'https://example.com/headphones.jpg'
+                  }
+              ]
+          }
+      )
+      ````
+    </CodeGroup>
+
+    Replace `YOUR_API_KEY` with your actual key from the dashboard settings.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+Catalog processing takes 5-10 minutes. You'll receive an email when complete.
+</Callout>
+
+## Step 3: Generate Your First Taste Prediction
+
+Once your catalog is uploaded:
+
+<Steps>
+  <Step title="Select Products" icon="search">
+    Go to **Predictions** > **New Prediction**.
+
+    Search and select sample products from your catalog.
+  </Step>
+  <Step title="Run Prediction" icon="zap">
+    Choose audience segment (e.g., "Fashion Enthusiasts").
+
+    Click **Generate Taste Scores**.
+  </Step>
+  <Step title="Review Results" icon="bar-chart-3">
+    View psychographic scores like desire, relevance, and vibe match.
+
+    Export as CSV for analysis.
+  </Step>
+</Steps>
+
+## Dashboard Navigation
+
+Explore key sections:
+
+<Columns cols={3}>
+  <Card title="Catalog" icon="database" href="#catalog">
+    Manage products, view sync status, and edit metadata.
+  </Card>
+  <Card title="Predictions" icon="trending-up" href="#predictions">
+    Generate and review taste intelligence outputs.
+  </Card>
+  <Card title="Insights" icon="activity" href="#insights">
+    Analyze trends, conversion uplift, and AOV improvements.
+  </Card>
+</Columns>
+
+## Next Steps
+
+<Expandable title="Common Troubleshooting" default-open="false">
+- **Upload failed?** Check CSV encoding (UTF-8) and file size `<50MB`.
+- **Predictions empty?** Ensure catalog has at least 10 products.
+- Need help? Visit the [Help Center](/help-center).
+</Expandable>
+
+Dive deeper with [Authentication](/authentication) for API access or [Configuration](/configuration) for advanced settings.
+
+<Callout kind="success">
+Congratulations! You're now predicting customer taste with PSYKHE AI. Generate more predictions to optimize your catalog for agentic commerce.
+</Callout>

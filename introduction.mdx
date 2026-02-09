@@ -1,0 +1,103 @@
+---
+title: Introduction to PSYKHE AI
+description: Discover PSYKHE AI, a psychographic world-model that predicts individual preferences across products, contexts, and experiences to enhance e-commerce personalization.
+---
+
+<Callout kind="info" title="Starter Kit Template">
+  This documentation was generated as a starter kit template based on your brand. Please review and customize the content to accurately reflect your product's features, APIs, and capabilities.
+</Callout>
+
+## Overview
+
+PSYKHE AI delivers taste intelligence through a psychographic world-model. You gain predictions on what each person wants across products, contexts, and experiences. This powers advanced e-commerce personalization, moving beyond basic demographics to deep preference understanding.
+
+Optimize your product catalog for agentic commerce. PSYKHE AI transforms content for AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization), making products discoverable on Google, ChatGPT, and Perplexity.
+
+## Key Features
+
+<Columns cols={3}>
+  <Card title="Taste Intelligence" icon="brain" href="#taste-intelligence">
+    Predict individual preferences with psychographic modeling that captures vibe and context.
+  </Card>
+  <Card title="Catalog Optimization" icon="package" href="#catalog-optimization">
+    Enrich product signals with human-aligned language for AI-compatible structures.
+  </Card>
+  <Card title="AEO/GEO Support" icon="search" href="#aeo-geo">
+    Boost discoverability across search engines and generative AI platforms.
+  </Card>
+</Columns>
+
+## Benefits
+
+PSYKHE AI drives measurable results in e-commerce:
+
+| Metric                  | Improvement          |
+|-------------------------|----------------------|
+| Conversion Rate         | 2x increase         |
+| Missed Opportunities    | 0% due to static PLPs|
+| Average Order Value (AOV)| Significant uplift  |
+
+These gains come from surfacing relevant adjacencies and personalized recommendations.
+
+<Callout kind="success">
+  Teams using PSYKHE AI see immediate lifts in engagement and revenue.
+</Callout>
+
+## Quick Start
+
+Get started with PSYKHE AI in minutes.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create your account at https://dashboard.psykhe.com.
+  </Step>
+  <Step title="Get API Key" icon="key">
+    Generate your key from the dashboard settings.
+  </Step>
+  <Step title="Integrate" icon="code">
+    Use this example to query preferences:
+
+````javascript
+const response = await fetch('https://api.example.com/v1/predict', {
+  method: 'POST',
+  headers: { 'Authorization': `Bearer ${YOUR_API_KEY}` },
+  body: JSON.stringify({ userId: 'user123', context: 'fashion-shopping' })
+});
+const data = await response.json();
+console.log(data.preferences);
+````
+
+  </Step>
+  <Step title="Optimize Catalog" icon="settings">
+    Upload your product feed for enrichment.
+  </Step>
+</Steps>
+
+## Use Cases
+
+<Tabs>
+  <Tab title="Fashion" icon="shirt">
+    Predict style preferences to personalize collections and reduce returns.
+  </Tab>
+  <Tab title="Beauty" icon="droplets">
+    Match products to skin types, vibes, and seasonal trends.
+  </Tab>
+  <Tab title="Retail" icon="shopping-bag">
+    Surface cross-category recommendations for higher AOV.
+  </Tab>
+</Tabs>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="rocket" href="/quickstart">
+    Set up your first integration.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your API access.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Explore the [Quickstart](/quickstart) next to build your first model.
+</Callout>

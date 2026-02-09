@@ -1,0 +1,21 @@
+---
+title: Integrate PSYKHE AI Personality Engine
+description: Quick start guide to API integration.
+---
+
+## Overview
+
+Connect your app to PSYKHE AI's engine for smart suggestions.
+
+<Steps>
+  <Step title="Get your API Key">
+    1. Log in to `https://app.psykhe.ai`
+    2. Go to API Keys and generate a key
+  </Step>
+  <Step title="Make your first API call">
+    ````bash
+    curl -H "Authorization: Bearer YOUR_API_KEY" \
+      https://api.psykhe.ai/v1/suggest?input=hello
+    ````
+  </Step>
+</Steps>

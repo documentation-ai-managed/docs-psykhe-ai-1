@@ -1,0 +1,129 @@
+---
+title: Core Concepts in PSYKHE AI
+description: Learn the foundational principles of PSYKHE AI's approach to personalization and product understanding.
+---
+
+## Overview
+
+PSYKHE AI builds a psychographic world-model to predict individual tastes across products, contexts, and experiences. You gain insights into user preferences by leveraging human-aligned language and enriched product signals. This enables optimization for emerging paradigms like AEO and GEO, moving beyond traditional SEO.
+
+<Callout kind="info">
+  These concepts form the backbone of PSYKHE AI. Master them to unlock precise personalization and boost conversions.
+</Callout>
+
+## Key Concepts
+
+Explore the foundational ideas powering PSYKHE AI through these core pillars.
+
+<Columns cols={2}>
+  <Card title="Psychographic World-Model" icon="brain">
+    PSYKHE AI creates a dynamic model of user psychology. It maps tastes, moods, and contexts to predict what individuals desire. Unlike demographic segmentation, this approach captures nuanced preferences like "cozy evening vibes" for product recommendations.
+  </Card>
+
+  <Card title="Human-Aligned Language" icon="languages">
+    Transform product descriptions into natural, vibe-based language. Enrich signals with emotional and contextual metadata, making items discoverable by AI agents and LLMs.
+  </Card>
+
+  <Card title="Enriched Product Signals" icon="signal">
+    Augment catalogs with psychographic tags, compatibility scores, and scenario fits. This structure supports agentic commerce where products "speak" to user intent.
+  </Card>
+
+  <Card title="Preference Prediction" icon="trending-up">
+    Models forecast user choices with high accuracy, surfacing relevant adjacencies and reducing missed opportunities on category pages.
+  </Card>
+</Columns>
+
+## Optimization Paradigms
+
+Understand the differences between AEO, GEO, and traditional SEO to future-proof your catalog.
+
+<Tabs>
+  <Tab title="AEO (Agentic Engine Optimization)" icon="zap">
+    Optimize for autonomous AI agents. Focus on structured, machine-readable signals that enable prompt-to-preference matching in agentic workflows.
+  </Tab>
+
+  <Tab title="GEO (Generative Engine Optimization)" icon="sparkles">
+    Tailor content for generative search engines like ChatGPT or Perplexity. Use human-aligned language to make products intelligible in conversational queries.
+  </Tab>
+
+  <Tab title="Traditional SEO" icon="search">
+    Keyword-driven optimization for static search. Limited by rigid matching; misses psychographic nuances and dynamic user contexts.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Prioritize AEO and GEO for agentic commerce. Traditional SEO complements but cannot replace psychographic depth.
+</Callout>
+
+## Preference Prediction Architecture
+
+PSYKHE AI's models process user data through a layered architecture.
+
+```mermaid
+graph TD
+    A[User Context & History] --> B[Psychographic Embedding]
+    B --> C[Product Signal Enrichment]
+    C --> D[Preference Prediction Model]
+    D --> E[Taste Recommendations]
+    F[Catalog Data] --> C
+```
+
+<Expandable title="Advanced Architecture Details" default-open="false">
+  The embedding layer uses transformer-based models fine-tuned on psychographic datasets. Prediction outputs include confidence scores and adjacency suggestions, with latency `<100ms` for real-time use.
+</Expandable>
+
+## Practical Examples
+
+Integrate predictions into your applications. Use the API to fetch personalized recommendations.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const response = await fetch('https://api.example.com/v1/predictions', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer YOUR_API_KEY' },
+    body: JSON.stringify({
+      userId: 'user_123',
+      context: 'evening_relaxation',
+      productIds: ['prod_456', 'prod_789']
+    })
+  });
+  const predictions = await response.json();
+  console.log(predictions.recommendations);
+  ```
+
+  ```python
+  import requests
+
+  response = requests.post(
+      'https://api.example.com/v1/predictions',
+      headers={'Authorization': 'Bearer YOUR_API_KEY'},
+      json={
+          'userId': 'user_123',
+          'context': 'evening_relaxation',
+          'productIds': ['prod_456', 'prod_789']
+      }
+  )
+  predictions = response.json()
+  print(predictions['recommendations'])
+  ```
+</CodeGroup>
+
+<ParamField path="userId" param-type="string" required="true">
+  Unique user identifier from your system.
+</ParamField>
+
+<ParamField path="context" param-type="string" required="false">
+  Current user scenario, e.g., `travel_planning`.
+</ParamField>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Set up your first integration.
+  </Card>
+
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your API access.
+  </Card>
+</Columns>
